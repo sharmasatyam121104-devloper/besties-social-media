@@ -6,8 +6,6 @@ Besties enables users to connect with friends, share posts, chat in real time, a
 
 ---
 
-## Live Deployment
-
 ### Frontend
 
 ### Backend API
